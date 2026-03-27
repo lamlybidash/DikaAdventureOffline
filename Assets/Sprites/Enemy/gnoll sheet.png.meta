@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: 3e7b2b933b460b74eb16c85cee65bded
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gnoll sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 052caad7e219d7a47ba75ecd5eae75e2
+      internalID: 573572920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_1
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f2ab521500b8c34faabf84bbcf8ae2a
+      internalID: -1551843051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_2
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4242e1a5f5be9e24a9765894da573c35
+      internalID: 1335182652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b14e8f640410f2947af79bb47a6f567a
+      internalID: -723362045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd605d5ddb60707449953185cb82a928
+      internalID: -1445368342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbdd47923c05ba64092930d57b68b7ec
+      internalID: -1605118016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_6
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee5140fa0a31c2e43b77f33b6632e501
+      internalID: 798292431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc7e0c43f978ec408ab374358fba9c3
+      internalID: 1735582128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_8
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1081.6666
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e205c825a2ca3a44f8381f7f3937c160
+      internalID: 967707124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5205a368535140843aa1ec5c06adabb4
+      internalID: 1690292315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_10
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 738f9e07a56802b468ae7702ebd6aee7
+      internalID: -1087686879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_11
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d95b6f66903034429be3a1a9fb84d4b
+      internalID: 548808203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d28718983bb20334c9f5ae94bbd81c14
+      internalID: -1163187091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1885f17405fbf144ea9f280fcaace44c
+      internalID: 80696967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dcb4d074ea053c429353b1290d28609
+      internalID: -1307300998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_15
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb80a049cb04f0459e88013bbf08ddb
+      internalID: 1012163993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_16
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da7465e757fd0b842a80e77ac7fd7ecc
+      internalID: -874268246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_17
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 865.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d1b595914e9b34290215432033f82f
+      internalID: 309693607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 232cebf6f7dc5c940b3d6be53cba429d
+      internalID: 952905998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_19
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31df69fbc371a7146bf901ed636f1ff6
+      internalID: -820044269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_20
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db6d20d53f0847c4fadc5a9b5492aa57
+      internalID: -1432942036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d913a2d74199564392c25c1261e5487
+      internalID: 78521648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b65c192e8184344a20cf544b58c9f1
+      internalID: 885213346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e841bccf90402f42a07ee640e96a5eb
+      internalID: -1711187810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_24
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d25d1618d8433184fb3d2edd01651950
+      internalID: -10044193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_25
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db74c230257313045a896ea3593437db
+      internalID: -1049729417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_26
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 649.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a40f7e6e0e3bf4eae25c917b3c54c4
+      internalID: -1603305373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbcdaa94d12469347b218a2344e150eb
+      internalID: 1519317091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_28
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3915771aeee8d7248bcdf5e55c0aa08f
+      internalID: 2120507676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_29
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d48b5e63bb31131499ee5edfac889e27
+      internalID: -911512867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ed095b87747bd48b50d6fc1c5d758c
+      internalID: 964619576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b190ce590c3f2f440a529a4f75536688
+      internalID: 2007971008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90cae597f8b631b44bdc10d1e0f4edb4
+      internalID: -1941991744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_33
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cd95ffcb5f462141a5e6cd9b808d2f6
+      internalID: 1379873564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_34
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f2aa95eb00170b49856cdfb85b8a1a7
+      internalID: 377053991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_35
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 433.6667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7463932816a2b45bfdeaa643f5d20e
+      internalID: -38703112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0cdcefe1ffda6044914ac23d2b483fd
+      internalID: -1782495762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_37
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae69668226f2c2546ba3184436323651
+      internalID: -553897507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_38
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94fbf0433f1ff646898bf9100460acd
+      internalID: -394668690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 399a1f39a9123bf488fa025b6175d960
+      internalID: 1500021275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1551e6d16e50dc04b80342cd11c4bd43
+      internalID: -308746827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8fc41fa3779fa4b836cc785f7ddefe
+      internalID: 701757315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_42
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c385c4d584dd44e99addd470c2d88e
+      internalID: 472567643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_43
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1198ad2ea78cc543a733c47f8dd2885
+      internalID: -1278899540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_44
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 217.66667
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182e5345b0436084089ef725f824d5c6
+      internalID: 885594105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d3fa7a3ca267b14eb6264c72426fe85
+      internalID: -1712731278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_46
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd05092bd74a47244b271244253ebde5
+      internalID: 898379044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_47
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bdcae0029be6e04c982110bedf05456
+      internalID: 1701773429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614d5a9f378e40749b9f431d317c7b62
+      internalID: -758728221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7263aeeecdb494a4c93e5231f619805a
+      internalID: 1076632276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d4cca4574bd3a499bf20808b18b48d
+      internalID: 1053843522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_51
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9ad9841d7c2679448f3d190da60c43d
+      internalID: -1568715626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_52
+      rect:
+        serializedVersion: 2
+        x: 2625
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509fa6b83adb4d041909d395d5faa56b
+      internalID: 277124786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gnoll sheet_53
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 1.6666718
+        width: 375
+        height: 216.33333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5ac8a1acb16cf04aaaf998a57ebd151
+      internalID: -134146631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      gnoll sheet_0: 573572920
+      gnoll sheet_1: -1551843051
+      gnoll sheet_10: -1087686879
+      gnoll sheet_11: 548808203
+      gnoll sheet_12: -1163187091
+      gnoll sheet_13: 80696967
+      gnoll sheet_14: -1307300998
+      gnoll sheet_15: 1012163993
+      gnoll sheet_16: -874268246
+      gnoll sheet_17: 309693607
+      gnoll sheet_18: 952905998
+      gnoll sheet_19: -820044269
+      gnoll sheet_2: 1335182652
+      gnoll sheet_20: -1432942036
+      gnoll sheet_21: 78521648
+      gnoll sheet_22: 885213346
+      gnoll sheet_23: -1711187810
+      gnoll sheet_24: -10044193
+      gnoll sheet_25: -1049729417
+      gnoll sheet_26: -1603305373
+      gnoll sheet_27: 1519317091
+      gnoll sheet_28: 2120507676
+      gnoll sheet_29: -911512867
+      gnoll sheet_3: -723362045
+      gnoll sheet_30: 964619576
+      gnoll sheet_31: 2007971008
+      gnoll sheet_32: -1941991744
+      gnoll sheet_33: 1379873564
+      gnoll sheet_34: 377053991
+      gnoll sheet_35: -38703112
+      gnoll sheet_36: -1782495762
+      gnoll sheet_37: -553897507
+      gnoll sheet_38: -394668690
+      gnoll sheet_39: 1500021275
+      gnoll sheet_4: -1445368342
+      gnoll sheet_40: -308746827
+      gnoll sheet_41: 701757315
+      gnoll sheet_42: 472567643
+      gnoll sheet_43: -1278899540
+      gnoll sheet_44: 885594105
+      gnoll sheet_45: -1712731278
+      gnoll sheet_46: 898379044
+      gnoll sheet_47: 1701773429
+      gnoll sheet_48: -758728221
+      gnoll sheet_49: 1076632276
+      gnoll sheet_5: -1605118016
+      gnoll sheet_50: 1053843522
+      gnoll sheet_51: -1568715626
+      gnoll sheet_52: 277124786
+      gnoll sheet_53: -134146631
+      gnoll sheet_6: 798292431
+      gnoll sheet_7: 1735582128
+      gnoll sheet_8: 967707124
+      gnoll sheet_9: 1690292315
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

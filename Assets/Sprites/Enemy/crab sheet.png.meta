@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: 91548c3d098915049b191a11a3051c90
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crab sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe4a5928e64b8d45bb33fb11abb7159
+      internalID: 1359341705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262353477c4ffa24bb4acd5e572bec66
+      internalID: -2054032945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_2
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9982bdbdf928e134d95ef640314c5e69
+      internalID: -1807781424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_3
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0679dc51d0dc0948badfa89cd2fabb1
+      internalID: 1300218491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_4
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 559b09546b1df404ba7f6849dc1d8873
+      internalID: -1616921059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_5
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36336757cece1604baffae978745b66c
+      internalID: -481268980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_6
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7b8bfd0eca08947ab8ea57c6ea90e4
+      internalID: -600741054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93eabc78d64b29a49aeefc01e95ba182
+      internalID: -638898477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 562.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8ef57eea01727e44ac1c8f8ec8e5fea
+      internalID: -953435245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf220a25598f0940b2d5425f700947f
+      internalID: 1207840390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_10
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba062547dc8004545849f70b287228cd
+      internalID: -1917617679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_11
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36924882c73cc6240ae6b3990f243551
+      internalID: 321688675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_12
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c5a51e7045c23f47aefc62e1e922a19
+      internalID: -479838010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_13
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c59df16a905f475439ae4900cbfd3f82
+      internalID: 518526070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_14
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959c82ff4cc90aa4e88f6990cb3b032a
+      internalID: 837747675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_15
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5dec1d9238a558429d7cdac42a4edca
+      internalID: -1382519721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1a9c0463db348468b052b2a6048eb9
+      internalID: -771857131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 450.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153073dcea6c9ae47bdda7f64464445f
+      internalID: -620709276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddaa0e34366a1e442aa08d6d79530397
+      internalID: 161271655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70fd31de64cdbb4bb1f472794b16b82
+      internalID: 1296674430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_20
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dbe63c493d23314dac2c43554d7f325
+      internalID: -1757348834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_21
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487fd629c8dd0dd4db5703b9873f0112
+      internalID: 466032345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_22
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95808d79bee58d0498312cbb824a1928
+      internalID: -645744453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_23
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c8a5e9dcae2f344891e179a9499bf5
+      internalID: 905933452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_24
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d3e9121324fd2d40ac3e01fe0ad79a0
+      internalID: -352243887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 047783fe3d8640540bfdcbbb476e1569
+      internalID: 874701423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 338.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef97fbd60d340a742b539d411dc4c458
+      internalID: -1362187443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0caca0163c50b8241a44f28e05c99e27
+      internalID: -1048325346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_28
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2384c94cf682d9640a02b55ed1905405
+      internalID: -1951146736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_29
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f35ab436cd5f849bbaaed765d5c8e6
+      internalID: -172955757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_30
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 507fe8439a4c3814b979ee6b2d76a314
+      internalID: 1757898981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_31
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c8cbde1be547004f834a78ce0b44f8c
+      internalID: 1720040930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_32
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7745d35fe911fcb408413ce40102c324
+      internalID: 1919488845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_33
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0d32956ea151224cb90d2c97f782dd9
+      internalID: -1365958281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f7034c87f9c75440b519de1062f8675
+      internalID: 1920170135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 226.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29d17ded9dd591c4ba1da666cff7bb93
+      internalID: 1285789936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50a01cd69b5e35e43a8593719360e998
+      internalID: -2050248250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_37
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbce3afe7bc78024fa99dd9cb08585ab
+      internalID: -1041967442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_38
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7a65a4fccfcf74ea4106ec589dcfed
+      internalID: -379410735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_39
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23eb6362619c1fc4d9f9b64112c47a70
+      internalID: -1494763748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_40
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3875056cc9a915e4f8fac845c27e6f23
+      internalID: -2135158628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_41
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4989c80c780308d478664b3b5a1b3691
+      internalID: 367087877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_42
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3672936c427bb458ed6b0b7fe74f46
+      internalID: 344422627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da9296fc46b49a4f995c8f770d8f1ee
+      internalID: 683164713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 114.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f6b52cab1ff3344f87541d9565a5880
+      internalID: 1159156022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d201d8cc01a9595418ba5b57dd8debc1
+      internalID: -374438167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_46
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 822a384893d0d8d439ca2bf4b492606c
+      internalID: -2084744227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_47
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4dcf3517de6cb74e88684d0531bcc28
+      internalID: -1767046005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_48
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd181454a731736479dea622f0011abc
+      internalID: 1739131578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_49
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb6016824add3fd49b7445bbd54359f0
+      internalID: 700097843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_50
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f0a98e84bfcef458842ee4a5ac04d0
+      internalID: 1067375326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_51
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feef9b7e124064c47a8bad6ac055076e
+      internalID: 370741909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_52
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f6e6e2fbb7576449a913039375cf7e
+      internalID: -1220664834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crab sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2.5
+        width: 150
+        height: 112.5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b54135dda99ba5f48b9546c34f3ca350
+      internalID: -717257007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      crab sheet_0: 1359341705
+      crab sheet_1: -2054032945
+      crab sheet_10: -1917617679
+      crab sheet_11: 321688675
+      crab sheet_12: -479838010
+      crab sheet_13: 518526070
+      crab sheet_14: 837747675
+      crab sheet_15: -1382519721
+      crab sheet_16: -771857131
+      crab sheet_17: -620709276
+      crab sheet_18: 161271655
+      crab sheet_19: 1296674430
+      crab sheet_2: -1807781424
+      crab sheet_20: -1757348834
+      crab sheet_21: 466032345
+      crab sheet_22: -645744453
+      crab sheet_23: 905933452
+      crab sheet_24: -352243887
+      crab sheet_25: 874701423
+      crab sheet_26: -1362187443
+      crab sheet_27: -1048325346
+      crab sheet_28: -1951146736
+      crab sheet_29: -172955757
+      crab sheet_3: 1300218491
+      crab sheet_30: 1757898981
+      crab sheet_31: 1720040930
+      crab sheet_32: 1919488845
+      crab sheet_33: -1365958281
+      crab sheet_34: 1920170135
+      crab sheet_35: 1285789936
+      crab sheet_36: -2050248250
+      crab sheet_37: -1041967442
+      crab sheet_38: -379410735
+      crab sheet_39: -1494763748
+      crab sheet_4: -1616921059
+      crab sheet_40: -2135158628
+      crab sheet_41: 367087877
+      crab sheet_42: 344422627
+      crab sheet_43: 683164713
+      crab sheet_44: 1159156022
+      crab sheet_45: -374438167
+      crab sheet_46: -2084744227
+      crab sheet_47: -1767046005
+      crab sheet_48: 1739131578
+      crab sheet_49: 700097843
+      crab sheet_5: -481268980
+      crab sheet_50: 1067375326
+      crab sheet_51: 370741909
+      crab sheet_52: -1220664834
+      crab sheet_53: -717257007
+      crab sheet_6: -600741054
+      crab sheet_7: -638898477
+      crab sheet_8: -953435245
+      crab sheet_9: 1207840390
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

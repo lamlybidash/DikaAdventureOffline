@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3feb9e612473014e84102c60606fbbe, type: 3}
+  m_Name: SoundDatabase
+  m_EditorClassIdentifier: 
+  sounds:
+  - id: jump
+    clip: {fileID: 8300000, guid: e4235767ef6eb044bbb12da34157b126, type: 3}
+    volume: 1
+  - id: chest_open
+    clip: {fileID: 8300000, guid: caf1bdb8ff58cce4bb347667c8984fa3, type: 3}
+    volume: 1
+  - id: normal_attack
+    clip: {fileID: 8300000, guid: 244d5ac8cd804c84d8080fcfcdf368a6, type: 3}
+    volume: 1
+  - id: skeleton_attack
+    clip: {fileID: 8300000, guid: c7227e9315b0c9c498798db46c1b4966, type: 3}
+    volume: 1
+  - id: hurt
+    clip: {fileID: 8300000, guid: 9fe10f9d2a7ef4642bfc555c91e4085d, type: 3}
+    volume: 1
+  - id: check_point
+    clip: {fileID: 8300000, guid: 07c5c39b3a790ec41bc73af36796ce39, type: 3}
+    volume: 1

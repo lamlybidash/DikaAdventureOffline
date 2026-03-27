@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0227755ab62597b40ab6de678bd13f9f, type: 3}
+  m_Name: ShadowWand
+  m_EditorClassIdentifier: 
+  idItem: shadow_wand
+  damage: 4
+  manaN: 3
+  manaA: 5
+  manaB: 0
+  cds: 1
+  des: "Tr\u01B0\u1EE3ng b\xF3ng \u0111\xEAm"
+  image: {fileID: 21300000, guid: 7af202d9e9beb7e41b33583fdfac914b, type: 3}
+  prefab: {fileID: 7135323421863846730, guid: 07f869897286d004ca3935a57063103f, type: 3}

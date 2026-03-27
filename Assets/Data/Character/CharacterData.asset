@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db2c177cf6e771a4e89b00941718f938, type: 3}
+  m_Name: CharacterData
+  m_EditorClassIdentifier: 
+  HP: 50
+  MP: 10
+  Speed: 7
+  AP: 2
+  MPGen: 2
+  Def: 2
+  HPpp: 10
+  MPpp: 2
+  Speedpp: 0.1
+  APpp: 1
+  MPGenpp: 0.5
+  Defpp: 0.5

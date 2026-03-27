@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - Character
+  - Enemy
+  - Bullet
+  - Item
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Character
+  - Ground
+  - Enemy
+  - ItemDrop
+  - Chest
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Character
+    uniqueID: 2642388693
+    locked: 0
+  - name: Enemy
+    uniqueID: 1877915339
+    locked: 0
+  - name: Env
+    uniqueID: 870241553
+    locked: 0
+  - name: TileMap
+    uniqueID: 152711477
+    locked: 0
+  - name: Item
+    uniqueID: 3800880947
+    locked: 0
+  - name: Effect
+    uniqueID: 2160583713
+    locked: 0
